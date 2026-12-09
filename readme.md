@@ -4,3 +4,4 @@ this is out options:
 -home
 -about
 -readme
+Thanks for the watching!
